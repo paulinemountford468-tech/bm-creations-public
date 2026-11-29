@@ -1,0 +1,9 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Very First Jigsaw | Brian Mountford</title>
+<style>body{margin:0;background:#e8f7ff;color:#112a42;font:1rem system-ui;text-align:center}header,nav{padding:.65rem;display:flex;gap:.9rem;flex-wrap:wrap;justify-content:center;align-items:center}h1{margin:.3rem;font-size:1.45rem}figure{margin:0;padding:.4rem}img{display:block;max-width:100%;max-height:76vh;margin:auto;object-fit:contain}button{padding:.5rem 1rem;font:inherit}a{color:#164982}</style>
+<header><a href="/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a><h1>My Very First Jigsaw</h1><a href="qr.svg">QR code</a><a href="mailto:?subject=My%20Very%20First%20Jigsaw&amp;body=https%3A%2F%2Fbm-creations-public.vercel.app%2Fmy-very-first-jigsaw%2F">Email this link</a></header>
+<nav aria-label="Flipbook pages"><button id="prev">Previous</button><output id="status" aria-live="polite"></output><button id="next">Next</button></nav><figure><img id="page" src="0.webp" alt="Front cover"></figure><script>
+const titles=['Front cover', 'Down on the Farm', 'My Life at My Job', 'My Life at School', 'My Visit to the Zoo', 'Back cover'];let i=0;
+const p=document.getElementById('page'),s=document.getElementById('status'),a=document.getElementById('prev'),b=document.getElementById('next');
+function show(n){i=Math.max(0,Math.min(titles.length-1,n));p.src=i+'.webp';p.alt=titles[i];s.textContent=(i+1)+' / '+titles.length+' · '+titles[i];a.disabled=i===0;b.disabled=i===titles.length-1;}
+a.onclick=()=>show(i-1);b.onclick=()=>show(i+1);document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});show(0);
+</script></html>

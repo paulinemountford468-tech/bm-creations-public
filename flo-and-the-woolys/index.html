@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flo and the Woolys | BM Creations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161733;color:#fff1d2;font:1rem system-ui;text-align:center}header{position:sticky;top:0;background:#161733;padding:.6rem;z-index:1}h1{font:bold clamp(1.15rem,4vw,1.8rem) Georgia;margin:0 0 .5rem;color:#ffda8c}nav{display:flex;justify-content:center;align-items:center;gap:.75rem;flex-wrap:wrap}button,select{font:inherit;padding:.5rem .65rem;border:0;border-radius:.35rem;color:#161733;background:#ffda8c}button:disabled{opacity:.5}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:3px}a{color:#ffda8c}.sharing{margin:.5rem 0 0;display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap;font-size:.9rem}figure{margin:0 auto;max-width:740px}img{display:block;width:100%;height:auto}@page{size:A4 portrait;margin:0}@media print{header{display:none}figure[hidden]{display:block!important}figure{max-width:none;break-after:page}figure:last-child{break-after:auto}img{width:210mm;height:297mm}}
+</style></head><body><header><h1>Flo and the Woolys</h1>
+<nav aria-label="Flipbook controls"><button id="prev" disabled>Previous</button><select id="jump" aria-label="Go to page"><option value="0">Front cover</option><option value="1">Page 1</option><option value="2">Page 2</option><option value="3">Page 3</option><option value="4">Page 4</option><option value="5">Page 5</option><option value="6">Page 6</option><option value="7">Page 7</option><option value="8">Page 8</option><option value="9">Page 9</option><option value="10">Page 10</option><option value="11">Page 11</option><option value="12">Page 12</option><option value="13">Page 13</option><option value="14">Page 14</option><option value="15">Page 15</option><option value="16">Back cover</option></select><button id="next">Next</button></nav>
+<div class="sharing"><a href="/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a><a href="mailto:?subject=Flo%20and%20the%20Woolys&amp;body=https%3A%2F%2Fbm-creations-public.vercel.app%2Fflo-and-the-woolys%2F">Email public link</a><a href="qr.svg">QR code</a></div></header>
+<main><figure aria-label="Front cover"><img src="page-00.webp" width="1055" height="1491" alt="Front cover of Flo and the Woolys" fetchpriority="high"></figure>
+<figure hidden aria-label="Page 1"><img src="page-01.webp" width="1055" height="1491" alt="Page 1 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 2"><img src="page-02.webp" width="1055" height="1491" alt="Page 2 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 3"><img src="page-03.webp" width="1055" height="1491" alt="Page 3 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 4"><img src="page-04.webp" width="1055" height="1491" alt="Page 4 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 5"><img src="page-05.webp" width="1055" height="1491" alt="Page 5 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 6"><img src="page-06.webp" width="1055" height="1491" alt="Page 6 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 7"><img src="page-07.webp" width="1055" height="1491" alt="Page 7 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 8"><img src="page-08.webp" width="1055" height="1491" alt="Page 8 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 9"><img src="page-09.webp" width="1055" height="1491" alt="Page 9 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 10"><img src="page-10.webp" width="1055" height="1491" alt="Page 10 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 11"><img src="page-11.webp" width="1055" height="1491" alt="Page 11 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 12"><img src="page-12.webp" width="1055" height="1491" alt="Page 12 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 13"><img src="page-13.webp" width="1055" height="1491" alt="Page 13 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 14"><img src="page-14.webp" width="1055" height="1491" alt="Page 14 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Page 15"><img src="page-15.webp" width="1055" height="1491" alt="Page 15 of Flo and the Woolys" loading="lazy"></figure>
+<figure hidden aria-label="Back cover"><img src="page-16.webp" width="1055" height="1491" alt="Back cover of Flo and the Woolys" loading="lazy"></figure></main>
+<script>
+const pages = [...document.querySelectorAll('figure')];
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const jump = document.getElementById('jump');
+let current = 0;
+function go(index) {
+    if (index < 0 || index >= pages.length) return;
+    pages[current].hidden = true;
+    current = index;
+    pages[current].hidden = false;
+    jump.value = String(current);
+    prev.disabled = current === 0;
+    next.disabled = current === pages.length - 1;
+    window.scrollTo(0, 0);
+}
+prev.onclick = () => go(current - 1);
+next.onclick = () => go(current + 1);
+jump.onchange = () => go(Number(jump.value));
+document.addEventListener('keydown', event => {
+    if (event.target === jump) return;
+    if (event.key === 'ArrowLeft') go(current - 1);
+    if (event.key === 'ArrowRight') go(current + 1);
+});
+</script></body></html>

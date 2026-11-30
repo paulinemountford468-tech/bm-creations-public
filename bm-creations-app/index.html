@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BM Creations">
+<meta name="theme-color" content="#11243c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<title>BM Creations</title>
+<script>
+  if (navigator.standalone === true || matchMedia('(display-mode: standalone)').matches) {
+    location.replace('/BM_MAIN_ENTRANCE_40.html');
+  }
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom)); background: #11243c; color: #fff5df; font: 1rem/1.55 system-ui, sans-serif; }
+  main { width: min(100%, 26rem); text-align: center; }
+  img { width: 92px; border-radius: 22px; }
+  h1 { margin: .65em 0; font: bold clamp(2rem, 8vw, 3rem) Georgia, serif; }
+  a { display: inline-block; padding: .85rem 1.2rem; border-radius: .7rem; color: #11243c; background: #f5ca74; font-weight: 700; }
+  p { margin: 1.6rem auto 0; max-width: 23rem; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="" width="92" height="92">
+  <h1>BM Creations</h1>
+  <a href="/BM_MAIN_ENTRANCE_40.html">Open Main Entrance</a>
+  <p>On iPhone, open this page in Safari. Tap <strong>Share</strong>, then <strong>Add to Home Screen</strong>. Turn on <strong>Open as Web App</strong> if shown, then tap <strong>Add</strong>.</p>
+</main>
+</body>
+</html>

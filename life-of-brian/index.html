@@ -2,22 +2,22 @@
 <html><head>
 <base href="https://animated-crisp-dd1078.netlify.app/">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
-<title>The Life of Brian — Mobile Stable</title>
+<title>The Life of Brian</title>
 <style>
 *{box-sizing:border-box} html,body{margin:0;height:100%;background:#111;color:white;font-family:Arial,sans-serif;overflow:hidden}
-#app{height:100%;display:grid;grid-template-rows:auto 1fr auto}
+#app{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
 header{display:flex;gap:8px;padding:8px;background:#071a38;border-bottom:2px solid #d7a72e;justify-content:center;align-items:center;flex-wrap:wrap}
 button{font:inherit;font-weight:700;padding:10px 14px;border:1px solid #d7a72e;border-radius:8px;background:#fff;color:#111;touch-action:manipulation}
 button:disabled{opacity:.45}
-main{min-height:0;display:flex;align-items:center;justify-content:center;padding:5px;background:#222}
-#page{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:white}
+main{min-height:0;overflow:auto;padding:5px;background:#222}main.whole{display:grid;place-items:center;overflow:hidden}
+#page{display:block;width:min(100%,1000px);height:auto;margin:auto;background:white}main.whole #page{width:100%;height:100%;min-height:0;object-fit:contain;background:transparent}
 footer{padding:9px;text-align:center;background:#071a38;border-top:2px solid #d7a72e;font-weight:700;min-height:42px}
 .glossary-link{align-self:center;background:#fff;color:#071a38;font-weight:700;padding:10px 14px;border-radius:8px}
 </style></head><body><div id="app">
-<header><a id="main-entrance" href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_39_WITH_ANEWAIRA.html" style="display:inline-block;font:inherit;font-weight:700;padding:10px 14px;border:1px solid #d7a72e;border-radius:8px;background:#d7a72e;color:#071a38;text-decoration:none">BACK TO MAIN ENTRANCE</a><a class="glossary-link" href="https://bm-creations-public.vercel.app/life-of-brian/creations-glossary.html">GLOSSARY ADDITIONS</a><button id="cover">COVER</button><button id="prev">◀ PREVIOUS</button><button id="next">NEXT ▶</button></header>
-<main><img id="page" alt=""></main><footer id="status">Loading…</footer>
+<header><a id="main-entrance" href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_40.html" style="display:inline-block;font:inherit;font-weight:700;padding:10px 14px;border:1px solid #d7a72e;border-radius:8px;background:#d7a72e;color:#071a38;text-decoration:none">BACK TO MAIN ENTRANCE</a><a class="glossary-link" href="https://bm-creations-public.vercel.app/life-of-brian/creations-glossary.html">GLOSSARY ADDITIONS</a><button id="size" type="button">Show Whole Page</button><button id="cover">COVER</button><button id="prev">◀ PREVIOUS</button><button id="next">NEXT ▶</button></header>
+<main id="reader"><img id="page" alt=""></main><footer id="status">Loading…</footer>
 </div><script>
 const pages=[{label:'Front Cover',src:'images/mobile_20261005_001.jpg'},
 {label:'Page 1',src:'images/mobile_20261005_002.jpg'},
@@ -189,6 +189,12 @@ const pages=[{label:'Front Cover',src:'images/mobile_20261005_001.jpg'},
 {label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 2',src:'images/mobile_20261005_168.jpg'},
 {label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 3',src:'images/mobile_20261005_169.jpg'}];
 let current=0, busy=true, requestId=0;
+const reader=document.getElementById('reader'), size=document.getElementById('size');
+size.onclick=()=>{
+ const whole=reader.classList.toggle('whole');
+ size.textContent=whole?'Make Page Bigger':'Show Whole Page';
+ reader.scrollTop=0;
+};
 const img=document.getElementById('page'), status=document.getElementById('status');
 const prev=document.getElementById('prev'), next=document.getElementById('next'), cover=document.getElementById('cover');
 function controls(){prev.disabled=busy||current===0;cover.disabled=busy||current===0;next.disabled=busy||current===pages.length-1;}
@@ -201,7 +207,8 @@ function loadPage(target){
  img.style.visibility='hidden';
  img.onload=()=>{
    if(my!==requestId) return;
-   current=target; img.dataset.ready='1'; img.style.visibility='visible';
+   current=target; img.alt=pages[current].label; reader.scrollTop=0;
+   img.dataset.ready='1'; img.style.visibility='visible';
    status.textContent=pages[current].label+' • '+(current+1)+' of '+pages.length;
    busy=false; controls();
  };

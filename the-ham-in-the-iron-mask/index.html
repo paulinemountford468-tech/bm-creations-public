@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ham in the Iron Mask | Brian Mountford</title>
+<style>
+* { box-sizing: border-box; }
+body { background: #111b30; color: #512618; margin: 0; font: 18px Georgia, serif; }
+nav { position: sticky; z-index: 1; top: 0; padding: .6rem; background: #0c1223; color: #fff6dd; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .55rem; font: 15px system-ui; }
+button, a { color: #412517; border: 1px solid #d1a951; background: #fff0c5; font: inherit; padding: .4rem .65rem; border-radius: .3rem; text-decoration: none; cursor: pointer; }
+button:disabled { opacity: .55; cursor: auto; }
+#position { min-width: 90px; text-align: center; }
+main { width: min(100% - 16px, 720px); margin: 12px auto 30px; }
+section { position: relative; aspect-ratio: 210 / 297; background: #f9eed0; box-shadow: 0 6px 24px #0008; }
+img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.cover { display: flex; flex-direction: column; justify-content: center; text-align: center; background: radial-gradient(ellipse, #fff4d1 35%, #d5a867); border: 8px double #956429; outline: 2px solid #59744b; outline-offset: -18px; }
+.cover h1 { margin: .12em 0; color: #822c23; font-size: clamp(45px, 11vw, 95px); line-height: 1; }
+.cover p:first-child { text-transform: uppercase; letter-spacing: .1em; font-weight: bold; }
+small { position: absolute; left: 5mm; bottom: 5mm; font-size: 8px; }
+[hidden] { display: none; }
+@page { size: A4 portrait; margin: 0; }
+@media print {
+ body { background: white; } nav { display: none; } main { width: auto; margin: 0; }
+ section, section[hidden] { display: block; width: 210mm; height: 297mm; box-shadow: none; break-after: page; }
+ .cover, .cover[hidden] { display: flex; } section:last-child { break-after: auto; }
+}
+
+</style>
+</head>
+<body>
+<nav aria-label="Flipbook controls"><button id="prev">Previous</button><span id="position" aria-live="polite"></span><button id="next">Next</button><a href="../BM_MAIN_ENTRANCE_40.html#page-118-the-ham-in-the-iron-mask">Back to Main Entrance</a><a href="mailto:?subject=The%20Ham%20in%20the%20Iron%20Mask&amp;body=https%3A%2F%2Fbm-creations-public.vercel.app%2Fthe-ham-in-the-iron-mask%2F">Email public link</a><a href="/alieham-comics/">Alieham Comics</a><a href="qr.svg">QR code</a></nav>
+<main><section aria-label="Front cover"><img src="page-0.webp" alt="Front cover" width="1054" height="1492"></section>
+<section hidden aria-label="Page 1 — The mayor’s missing hat"><img src="page-1.webp" alt="Page 1 — The mayor’s missing hat" width="1054" height="1492"></section>
+<section hidden aria-label="Page 2 — One lump or two?"><img src="page-2.webp" alt="Page 2 — One lump or two?" width="1054" height="1492"></section>
+<section hidden aria-label="Back cover"><img src="page-3.webp" alt="Back cover" width="1054" height="1492"></section></main>
+<script>
+const pages = Array.from(document.querySelectorAll('main section'));
+const previous = document.getElementById('prev');
+const next = document.getElementById('next');
+const position = document.getElementById('position');
+let current = 0;
+function turnTo(index) {
+    current = Math.max(0, Math.min(index, pages.length - 1));
+    pages.forEach((page, number) => { page.hidden = number !== current; });
+    previous.disabled = current === 0;
+    next.disabled = current === pages.length - 1;
+    position.textContent = (current + 1) + ' / ' + pages.length + ' · ' + pages[current].getAttribute('aria-label');
+    window.scrollTo(0, 0);
+}
+previous.onclick = () => turnTo(current - 1);
+next.onclick = () => turnTo(current + 1);
+document.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        turnTo(current + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+});
+turnTo(0);
+</script>
+</body>
+</html>

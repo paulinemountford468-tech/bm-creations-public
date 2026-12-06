@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neli and the Pond · Story Two</title>
+<title>Neli and the Pond · Story Number Two</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#153027;color:#fff8e8;font:1rem system-ui;text-align:center}
@@ -15,13 +15,13 @@ button{cursor:pointer}button:disabled{opacity:.45;cursor:default}output{min-widt
 details{padding:1rem}summary{cursor:pointer}details img{display:block;width:min(220px,100%);margin:.75rem auto}
 @media(max-width:38rem){main img{max-height:calc(100dvh - 7rem)}nav{font-size:.9rem}}
 </style>
-<main><img id="art" src="01.webp" alt="Page 1 of Neli and the Pond"></main>
+<main><img id="art" src="00.webp" alt="Neli and the Pond, Story Number Two, created by Brian Mountford"></main>
 <nav aria-label="Reading controls">
 <button id="previous" disabled>‹ Previous</button>
-<output id="label" aria-live="polite">Page 1 of 12</output>
+<output id="label" aria-live="polite">Front cover</output>
 <button id="next">Next ›</button>
 <button id="zoom" aria-pressed="false">Enlarge</button>
-<a href="/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a>
+<a href="/BM_MAIN_ENTRANCE_40.html#page-125-neli-and-the-pond">Back to Main Entrance</a>
 </nav>
 <details><summary>Share the flipbook</summary><img src="qr.png" alt="QR code for Neli and the Pond"><a href="qr.png" download="Neli-and-the-Pond-QR.png">Save QR code</a></details>
 <script>
@@ -30,20 +30,20 @@ const previous = document.getElementById('previous');
 const next = document.getElementById('next');
 const label = document.getElementById('label');
 const zoom = document.getElementById('zoom');
-let page = 1;
+let page = 0;
 const imageFile = index => String(index).padStart(2, '0') + '.webp';
 
 function showPage(index) {
-  if (index < 1 || index > 12) return;
+  if (index < 0 || index > 13) return;
   page = index;
-  const title = 'Page ' + index + ' of 12';
+  const title = index === 0 ? 'Front cover' : index === 13 ? 'Back cover' : 'Page ' + index + ' of 12';
   art.src = imageFile(index);
-  art.alt = title;
+  art.alt = index === 0 ? 'Neli and the Pond, Story Number Two, created by Brian Mountford' : index === 13 ? 'Back cover with a blue dragonfly look-and-find activity' : title;
   label.textContent = title;
-  previous.disabled = index === 1;
-  next.disabled = index === 12;
+  previous.disabled = index === 0;
+  next.disabled = index === 13;
   window.scrollTo(0, 0);
-  if (index < 12) new Image().src = imageFile(index + 1);
+  if (index < 13) new Image().src = imageFile(index + 1);
 }
 previous.onclick = () => showPage(page - 1);
 next.onclick = () => showPage(page + 1);
@@ -56,6 +56,6 @@ document.addEventListener('keydown', event => {
   if (event.key === 'ArrowLeft') showPage(page - 1);
   if (event.key === 'ArrowRight') showPage(page + 1);
 });
-showPage(1);
+showPage(0);
 </script>
 </html>

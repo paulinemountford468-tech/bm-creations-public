@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albert the Caterpillar and the Magic Rainbow</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141228;color:#fff6df;font:1rem system-ui;text-align:center}
+main img{display:block;width:min(100%, calc((100dvh - 3.5rem) * .7071));height:auto;margin:auto}
+main.zoom img{width:min(100%,1055px)}nav{min-height:3.5rem;display:flex;align-items:center;justify-content:center;gap:.4rem;background:#211b37;position:sticky;bottom:0}
+button,summary,a{color:inherit}button{background:#40345b;border:1px solid #ae92ce;border-radius:.5rem;padding:.55em;font:inherit;cursor:pointer}button:disabled{opacity:.45}output{min-width:6.2em}details{padding:1rem}summary{cursor:pointer}details img{display:block;margin:.8rem auto;width:220px;max-width:100%}
+</style>
+<main><img id="art" src="00.webp" alt="Front cover"></main>
+<nav aria-label="Reading controls"><button id="prev" disabled>‹ Previous</button><output id="label" aria-live="polite">Front cover</output><button id="next">Next ›</button><button id="zoom" aria-pressed="false">Enlarge</button></nav>
+<details><summary>Share or scan the QR code</summary><img src="qr.png" alt="QR code for the public flipbook"><a href="qr.png" download="Albert-Magic-Rainbow-QR.png">Save QR code</a><p><a href="/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a></p></details>
+<script>
+const art=document.querySelector('#art'), prev=document.querySelector('#prev'), next=document.querySelector('#next'), label=document.querySelector('#label'), zoom=document.querySelector('#zoom');
+let page=0;
+const file=n=>String(n).padStart(2,'0')+'.webp';
+function show(n){
+ if(n<0||n>19)return;
+ page=n;
+ const title=n===0?'Front cover':n===19?'Back cover':'Page '+n+' of 18';
+ art.src=file(n); art.alt=n===0?'Albert the Caterpillar and the Magic Rainbow, written by Brian Mountford':title;
+ label.textContent=title; prev.disabled=n===0; next.disabled=n===19;
+ window.scrollTo(0,0);
+ if(n<19)new Image().src=file(n+1);
+}
+prev.onclick=()=>show(page-1);next.onclick=()=>show(page+1);
+zoom.onclick=()=>{const enlarged=art.parentElement.classList.toggle('zoom');zoom.textContent=enlarged?'Fit page':'Enlarge';zoom.setAttribute('aria-pressed',String(enlarged));};
+document.addEventListener('keydown',event=>{if(event.key==='ArrowLeft')show(page-1);if(event.key==='ArrowRight')show(page+1);});
+show(0);
+</script>
+</html>

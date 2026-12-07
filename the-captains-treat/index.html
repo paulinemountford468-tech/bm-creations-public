@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Captain’s Treat · The Fiddlers End Mob</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#153027;color:#fff8e8;font:1rem system-ui;text-align:center}
+a{color:inherit}
+main img{display:block;width:auto;max-width:100%;max-height:calc(100dvh - 5rem);margin:auto;object-fit:contain}
+main.enlarged img{width:min(100%,1054px);max-height:none;height:auto}
+nav{position:sticky;bottom:0;background:#18372c;padding:.4rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem}
+button,nav a{font:inherit;color:inherit;background:#285344;border:1px solid #9ec5a7;border-radius:.5rem;padding:.45rem .65rem;text-decoration:none}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}output{min-width:6.2em}
+details{padding:1rem}summary{cursor:pointer}details img{display:block;width:min(220px,100%);margin:.75rem auto}
+@media(max-width:38rem){main img{max-height:calc(100dvh - 7rem)}nav{font-size:.9rem}}
+</style>
+<main><img id="art" src="00.webp" alt="The Captain’s Treat, The Fiddlers End Mob, created by Brian Mountford"></main>
+<nav aria-label="Reading controls">
+<button id="previous" disabled>‹ Previous</button>
+<output id="label" aria-live="polite">Front cover</output>
+<button id="next">Next ›</button>
+<button id="zoom" aria-pressed="false">Enlarge</button>
+<a href="/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a>
+</nav>
+<details><summary>Share the flipbook</summary><img src="qr.png" alt="QR code for The Captain’s Treat"><a href="qr.png" download="The-Captains-Treat-QR.png">Save QR code</a></details>
+<script>
+const art = document.getElementById('art');
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+const label = document.getElementById('label');
+const zoom = document.getElementById('zoom');
+let page = 0;
+const imageFile = index => String(index).padStart(2, '0') + '.webp';
+
+function showPage(index) {
+  if (index < 0 || index > 8) return;
+  page = index;
+  const title = index === 0 ? 'Front cover' : index === 8 ? 'Back cover' : 'Page ' + index + ' of 7';
+  art.src = imageFile(index);
+  art.alt = index === 0 ? 'The Captain’s Treat, The Fiddlers End Mob, created by Brian Mountford' : index === 8 ? 'Back cover showing Captain Wink waving from the No. 47 bus' : title;
+  label.textContent = title;
+  previous.disabled = index === 0;
+  next.disabled = index === 8;
+  window.scrollTo(0, 0);
+  if (index < 8) new Image().src = imageFile(index + 1);
+}
+previous.onclick = () => showPage(page - 1);
+next.onclick = () => showPage(page + 1);
+zoom.onclick = () => {
+  const enlarged = art.parentElement.classList.toggle('enlarged');
+  zoom.setAttribute('aria-pressed', String(enlarged));
+  zoom.textContent = enlarged ? 'Fit page' : 'Enlarge';
+};
+document.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft') showPage(page - 1);
+  if (event.key === 'ArrowRight') showPage(page + 1);
+});
+showPage(0);
+</script>
+</html>

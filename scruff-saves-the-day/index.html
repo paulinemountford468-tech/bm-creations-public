@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scruff Saves the Day · Flo and the Woolys</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#211411;color:#fff2ce;font:1rem system-ui;text-align:center}main{display:grid;justify-items:center;gap:.5rem;padding:.5rem}img{display:block;width:auto;max-width:100%;height:min(calc(100dvh - 8rem),135vw);object-fit:contain;box-shadow:0 0 1rem #0008}footer{display:flex;justify-content:center;gap:.4rem 1rem;flex-wrap:wrap;padding:0 .5rem .5rem}a{color:inherit;text-underline-offset:.2em}nav{display:flex;align-items:center;justify-content:center;gap:.7rem;flex-wrap:wrap}button,select{font:inherit;padding:.55rem .75rem;border-radius:.45rem;border:1px solid #c08e42;background:#fff1cc;color:#211411}button:disabled{opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #ffcf62;outline-offset:3px}@media(prefers-reduced-motion:no-preference){img.turn{animation:turn .22s ease-out}@keyframes turn{from{opacity:.65;transform:perspective(900px) rotateY(-5deg)}to{opacity:1;transform:none}}}
+</style>
+<main><img id="page" src="0.jpg" alt="Front cover of Scruff Saves the Day">
+<nav aria-label="Book pages"><button id="prev">Previous</button><select id="jump" aria-label="Choose page"></select><button id="next">Next</button></nav></main>
+<footer><a href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_40.html">Back to Main Entrance</a><a href="mailto:?subject=Scruff%20Saves%20the%20Day&amp;body=https%3A%2F%2Fbm-creations-public.vercel.app%2Fscruff-saves-the-day%2F">Share by email</a><a href="qr.png" download="Scruff_Saves_the_Day_QR.png">Download QR code</a></footer>
+<script>
+const labels=['Front cover',...Array.from({length:13},(_,i)=>'Page '+(i+1)),'Back cover'];
+const page=document.querySelector('#page'),jump=document.querySelector('#jump'),prev=document.querySelector('#prev'),next=document.querySelector('#next');
+for(const [i,label] of labels.entries()) jump.add(new Option(label,i));
+let current=0,startX=null;
+function show(value){
+ current=Math.max(0,Math.min(14,value));
+ page.src=current+'.jpg';
+ page.alt=labels[current]+' of Scruff Saves the Day';
+ page.classList.remove('turn');void page.offsetWidth;page.classList.add('turn');
+ jump.value=current;prev.disabled=current===0;next.disabled=current===14;
+ for(const neighbour of [current-1,current+1]) if(neighbour>=0&&neighbour<=14) new Image().src=neighbour+'.jpg';
+}
+prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);jump.onchange=()=>show(Number(jump.value));
+document.addEventListener('keydown',e=>{if(e.target===jump)return;if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+page.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX},{passive:true});
+page.addEventListener('touchend',e=>{if(startX!==null){const distance=e.changedTouches[0].clientX-startX;if(Math.abs(distance)>45)show(current+(distance<0?1:-1));startX=null}},{passive:true});
+show(0);
+</script></html>

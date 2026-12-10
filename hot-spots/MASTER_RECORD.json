@@ -2,7 +2,7 @@
   "title": "Hot Spots",
   "creator": "Brian Mountford",
   "version": "Bright red two-page presentation approved 10 December 2026",
-  "status": "Approved for publication",
+  "status": "LOCKED",
   "public_url": "https://bm-creations-public.vercel.app/hot-spots/",
   "main_entrance_entry": 134,
   "archives_anchor": "hot-spots",
@@ -16,5 +16,7 @@
       "file": "page-02.png",
       "sha256": "467a3bf5131d9f034b34c50c0b58e3385deb17654810d6b393187b20aa33cf4f"
     }
-  ]
+  ],
+  "locked_on": "2026-12-10",
+  "preservation_rule": "Preserve both approved bright red pages exactly unless Brian Mountford explicitly requests changes."
 }

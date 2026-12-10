@@ -1,0 +1,89 @@
+{
+  "title": "William the Worm \u2014 A Tia and Poppy Adventure",
+  "date": "2026-12-10",
+  "author": "Brian Mountford",
+  "assembly_authorisation": "User requested final flipbook, public link, QR code and addition to BM Archives and Main Entrance after locking the back cover.",
+  "preservation_rule": "Every selected source PNG is preserved byte for byte. Do not regenerate, crop, recolour, rewrite or destructively resize approved artwork.",
+  "main_entrance_entry": 129,
+  "public_url": "https://bm-creations-public.vercel.app/william-the-worm/",
+  "qr_destination": "https://bm-creations-public.vercel.app/william-the-worm/",
+  "images": [
+    {
+      "label": "Front cover",
+      "file": "page-00.png",
+      "sha256": "eb8bf55bb244be7dc37cf53812f8bee7e0976f2013d5723ef74a256d790c87e7",
+      "bytes": 3331903,
+      "source": "exec-8218a2b2-547a-4662-a107-dd6fa0165a91.png"
+    },
+    {
+      "label": "Page 1",
+      "file": "page-01.png",
+      "sha256": "909e26ab4def84334c46686713c8c191cc0c36719b21ac9cfdf24b6ffe9ef6f7",
+      "bytes": 2977704,
+      "source": "A Rainy Day at Blossom House.png"
+    },
+    {
+      "label": "Page 2",
+      "file": "page-02.png",
+      "sha256": "fdbd17eea647271fbf00a6f67b4c012ffa109686cc8cd28428974000ceab18aa",
+      "bytes": 3395637,
+      "source": "exec-034c75f0-f500-4bd0-8303-0cf6fc186168.png"
+    },
+    {
+      "label": "Page 3",
+      "file": "page-03.png",
+      "sha256": "8a64670e6ea27666ba26091a036639bcacd93dd6f37fb879130f7685d009f31b",
+      "bytes": 3193761,
+      "source": "exec-97b2dda0-02be-49d6-99fd-56024678e160.png"
+    },
+    {
+      "label": "Page 4",
+      "file": "page-04.png",
+      "sha256": "877688b61157ffd8f27960cbc32d4cb4cc6327e29efaf49410deb353e404661a",
+      "bytes": 3236331,
+      "source": "exec-eead1eb7-edbb-4a8f-9098-4eec27533859.png"
+    },
+    {
+      "label": "Page 5",
+      "file": "page-05.png",
+      "sha256": "1163b8c77362111b36260a9e80e6bc62c41721195b9d57cedb1aca93bcce973e",
+      "bytes": 3208426,
+      "source": "exec-595fcaf7-d870-4858-9676-9b0cb9540ed4.png"
+    },
+    {
+      "label": "Page 6",
+      "file": "page-06.png",
+      "sha256": "efaecb79e0590a5dec1b84020ad707c1005cb6b2ae55cc173a4fd09097f6cc39",
+      "bytes": 3175892,
+      "source": "exec-e1ea364c-ffd5-4927-9675-369bac4e2307.png"
+    },
+    {
+      "label": "Page 7",
+      "file": "page-07.png",
+      "sha256": "f801f213c6e116cfd85790f57bf2eb9bc071f338152c7987be11796fbd80ce7f",
+      "bytes": 3382193,
+      "source": "exec-c7c5f1aa-17c1-4412-8d39-c3a3ab8cb497.png"
+    },
+    {
+      "label": "Page 8",
+      "file": "page-08.png",
+      "sha256": "300d91effef7a399eead7396d60d680304d1df908de885d411c300c812d44d3b",
+      "bytes": 3220060,
+      "source": "exec-73457768-5b52-4253-ae0a-1ecee9398b2b.png"
+    },
+    {
+      "label": "Page 9",
+      "file": "page-09.png",
+      "sha256": "3c7e8bd34536ed6e4db9a676d3699b7260af77c54c484ccdef2a0617e452f8b7",
+      "bytes": 3195323,
+      "source": "exec-65421d52-5fab-4e5f-a9ff-a4f8d897629a.png"
+    },
+    {
+      "label": "Back cover",
+      "file": "page-10.png",
+      "sha256": "d54a4dd852cf1d5797e405b1463f6babacc7be855b3c59450f3d1646470f387d",
+      "bytes": 3481634,
+      "source": "exec-15bd82e9-5cd8-4873-880f-a93f00451830.png"
+    }
+  ]
+}

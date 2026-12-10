@@ -1,6 +1,6 @@
 {
   "title": "The Magical Christmas Tree",
-  "status": "Locked approved artwork",
+  "status": "LOCKED \u2014 complete approved flipbook",
   "public_url": "https://bm-creations-public.vercel.app/magical-christmas-tree/",
   "story_pages": 11,
   "total_images": 13,
@@ -83,5 +83,9 @@
       "sha256": "7f271c6e1990b51302f7016df49674f91033fac11bc05246c089304c5738710d",
       "locked": true
     }
-  ]
+  ],
+  "locked_on": "2026-12-10",
+  "main_entrance_entry": 131,
+  "archives_anchor": "magical-christmas-tree",
+  "preservation_rule": "Preserve all 13 approved artwork files exactly unless Brian Mountford requests a change."
 }

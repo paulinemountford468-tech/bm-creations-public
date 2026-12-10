@@ -1,0 +1,87 @@
+{
+  "title": "The Magical Christmas Tree",
+  "status": "Locked approved artwork",
+  "public_url": "https://bm-creations-public.vercel.app/magical-christmas-tree/",
+  "story_pages": 11,
+  "total_images": 13,
+  "images": [
+    {
+      "position": 0,
+      "file": "page-00.png",
+      "sha256": "10cc8318f3bcc69df455026d0316bdd6658af47ae620cfed85deea92c9cb45d6",
+      "locked": true
+    },
+    {
+      "position": 1,
+      "file": "page-01.png",
+      "sha256": "d23b73fb9b70ab5886fb2284b7c186c70436bc411350c8dfc9988701f1b5b3ca",
+      "locked": true
+    },
+    {
+      "position": 2,
+      "file": "page-02.png",
+      "sha256": "95ffac275a68ed889e4ca53a6e02746eea7763714973658ae734409e33c85627",
+      "locked": true
+    },
+    {
+      "position": 3,
+      "file": "page-03.png",
+      "sha256": "66731a320e749ff58e4081bed8b7f61af237711b76e4d4147136e64e80c5f6a3",
+      "locked": true
+    },
+    {
+      "position": 4,
+      "file": "page-04.png",
+      "sha256": "67f8ff519218fd590722a557ecee01c2d7919445e160904bfbecfb30802f0431",
+      "locked": true
+    },
+    {
+      "position": 5,
+      "file": "page-05.png",
+      "sha256": "23e72bafa8ca3e49b8407d101c292a47c14ec9863f42be6751548e6d1d24e28e",
+      "locked": true
+    },
+    {
+      "position": 6,
+      "file": "page-06.png",
+      "sha256": "8339809ad4783e3b11db943a75b9b3e9643172cc8277a1750f73bacb29562b9d",
+      "locked": true
+    },
+    {
+      "position": 7,
+      "file": "page-07.png",
+      "sha256": "7e07db580f9f527b6b36d2851c2b878f71b242826371849c04ef4a169bfde773",
+      "locked": true
+    },
+    {
+      "position": 8,
+      "file": "page-08.png",
+      "sha256": "fa402386cd259d1149642fb2b7ecd08901e3f21ba9d696f2fb60d7c9bc00ac76",
+      "locked": true
+    },
+    {
+      "position": 9,
+      "file": "page-09.png",
+      "sha256": "2517b70bcee74d6b2d0507ae7644c6a9ccc41b4e9e3558832ec970943b736141",
+      "locked": true
+    },
+    {
+      "position": 10,
+      "file": "page-10.png",
+      "sha256": "b32aa078208f7063a04a86a7a077097c767713de8100baf7c252c63b4bcbd290",
+      "locked": true
+    },
+    {
+      "position": 11,
+      "file": "page-11.png",
+      "sha256": "e9a03721d8218b50b81d7dba5ca3c07a4d294263533d817c9cd522c81162a204",
+      "locked": true
+    },
+    {
+      "position": 12,
+      "file": "page-12.png",
+      "sha256": "7f271c6e1990b51302f7016df49674f91033fac11bc05246c089304c5738710d",
+      "locked": true
+    }
+  ]
+}

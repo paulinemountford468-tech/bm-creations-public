@@ -16,7 +16,7 @@ main{min-height:0;overflow:auto;padding:5px;background:#222}main.whole{display:g
 footer{padding:9px;text-align:center;background:#071a38;border-top:2px solid #d7a72e;font-weight:700;min-height:42px}
 .glossary-link{align-self:center;background:#fff;color:#071a38;font-weight:700;padding:10px 14px;border-radius:8px}
 </style></head><body><div id="app">
-<header><a id="main-entrance" href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_40.html" style="display:inline-block;font:inherit;font-weight:700;padding:10px 14px;border:1px solid #d7a72e;border-radius:8px;background:#d7a72e;color:#071a38;text-decoration:none">BACK TO MAIN ENTRANCE</a><a class="glossary-link" href="https://bm-creations-public.vercel.app/life-of-brian/creations-glossary.html">GLOSSARY ADDITIONS</a><a class="glossary-link" href="creations-glossary.html#comics">COMICS AND COLLECTABLES</a><button id="size" type="button">Show Whole Page</button><button id="cover">COVER</button><button id="prev">◀ PREVIOUS</button><button id="next">NEXT ▶</button></header>
+<header><a id="main-entrance" href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_40.html" style="display:inline-block;font:inherit;font-weight:700;padding:10px 14px;border:1px solid #d7a72e;border-radius:8px;background:#d7a72e;color:#071a38;text-decoration:none">BACK TO MAIN ENTRANCE</a><a class="glossary-link" href="https://bm-creations-public.vercel.app/life-of-brian/creations-glossary.html">GLOSSARY ADDITIONS</a><a class="glossary-link" href="creations-glossary.html#comics">COMICS AND COLLECTABLES</a><button id="size" type="button">Show Whole Page</button><button id="cover">COVER</button><button id="tribute">THE WIFE OF BRIAN</button><button id="prev">◀ PREVIOUS</button><button id="next">NEXT ▶</button></header>
 <main id="reader"><img id="page" alt=""></main><footer id="status">Loading…</footer>
 </div><script>
 const pages=[{label:'Front Cover',src:'images/mobile_20261005_001.jpg'},
@@ -187,7 +187,8 @@ const pages=[{label:'Front Cover',src:'images/mobile_20261005_001.jpg'},
 {label:'SECTION 8 — ANIMATION AND FLIPBOOKS — PAGE 1',src:'images/mobile_20261005_166.jpg'},
 {label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 1',src:'images/mobile_20261005_167.jpg'},
 {label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 2',src:'images/mobile_20261005_168.jpg'},
-{label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 3',src:'images/mobile_20261005_169.jpg'}];
+{label:'SECTION 9 — THE ALIEHAMS ARE COMING — PAGE 3',src:'images/mobile_20261005_169.jpg'},
+{label:'THE WIFE OF BRIAN',src:'https://bm-creations-public.vercel.app/life-of-brian/the-wife-of-brian.png'}];
 let current=0, busy=true, requestId=0;
 const reader=document.getElementById('reader'), size=document.getElementById('size');
 size.onclick=()=>{
@@ -217,6 +218,10 @@ function loadPage(target){
  img.src=pages[target].src+'?r=20261005b';
 }
 prev.onclick=()=>loadPage(current-1); next.onclick=()=>loadPage(current+1); cover.onclick=()=>loadPage(0);
+document.getElementById('tribute').onclick=()=>loadPage(pages.length-1);
 // No swipe, animation, auto-turn, keyboard, or preloading.
-current=0; busy=false; loadPage(0);
+current=0; busy=false;
+const openTribute=location.hash==='#the-wife-of-brian';
+if(openTribute){reader.classList.add('whole');size.textContent='Make Page Bigger';}
+loadPage(openTribute?pages.length-1:0);
 </script></body></html>

@@ -85,5 +85,10 @@
       "bytes": 3481634,
       "source": "exec-15bd82e9-5cd8-4873-880f-a93f00451830.png"
     }
-  ]
+  ],
+  "status": "APPROVED LOCKED MASTER",
+  "locked_date": "2026-12-10",
+  "user_verified_working": true,
+  "lock_authorisation": "Brian said: lock all that it works fine.",
+  "published_commit": "e2f349d335bba6a80d47261088132e215b45bb2c"
 }

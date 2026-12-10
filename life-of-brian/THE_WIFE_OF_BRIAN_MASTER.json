@@ -1,0 +1,16 @@
+{
+  "title": "THE WIFE OF BRIAN",
+  "status": "APPROVED LOCKED MASTER",
+  "approved_date": "2026-12-09",
+  "publication_date": "2026-12-10",
+  "source_library_file_id": "libfile_bb482670ea788191bcce95da82bedcd8",
+  "file": "the-wife-of-brian.png",
+  "sha256": "86182cab3ea1596a76ade8888b3cff91442df351b316fc5fb695aba6a9538ca5",
+  "bytes": 2198378,
+  "public_url": "https://bm-creations-public.vercel.app/life-of-brian/#the-wife-of-brian",
+  "main_entrance_entry": 130,
+  "previous_autobiography_images": 169,
+  "autobiography_images_after_append": 170,
+  "preservation_rule": "Exact approved image, unchanged bytes. All 169 existing image references remain in their original order.",
+  "authorisation": "Brian accepted the recreated tribute page and requested its addition as the new final page on 9 December; he asked to continue its publication on 10 December."
+}

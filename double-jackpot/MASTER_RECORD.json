@@ -1,0 +1,18 @@
+{
+  "title": "Double Jackpot \u2014 Brian Mountford",
+  "status": "LOCKED",
+  "locked_on": "2026-12-10",
+  "public_url": "https://bm-creations-public.vercel.app/double-jackpot/",
+  "page_count": 2,
+  "images": [
+    {
+      "file": "page-01.png",
+      "sha256": "1ca270ff95418f350c5fa17ac2336dd7b930a1791c2cb0b3233aa90cf60769a9"
+    },
+    {
+      "file": "page-02.png",
+      "sha256": "fdc388028917477dd6e68d9417b9b242f35e6e692ab15052ed4ed1d5aea75857"
+    }
+  ],
+  "preservation_rule": "Preserve both approved pages exactly unless Brian Mountford explicitly requests changes."
+}

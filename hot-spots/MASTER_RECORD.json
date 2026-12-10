@@ -1,0 +1,20 @@
+{
+  "title": "Hot Spots",
+  "creator": "Brian Mountford",
+  "version": "Bright red two-page presentation approved 10 December 2026",
+  "status": "Approved for publication",
+  "public_url": "https://bm-creations-public.vercel.app/hot-spots/",
+  "main_entrance_entry": 134,
+  "archives_anchor": "hot-spots",
+  "page_count": 2,
+  "images": [
+    {
+      "file": "page-01.png",
+      "sha256": "d325ec6e20870d21974593a6151ac0f2bf6ae91ae11b80e1f35987854b76bc94"
+    },
+    {
+      "file": "page-02.png",
+      "sha256": "467a3bf5131d9f034b34c50c0b58e3385deb17654810d6b393187b20aa33cf4f"
+    }
+  ]
+}

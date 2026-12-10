@@ -14,5 +14,7 @@
       "sha256": "fdc388028917477dd6e68d9417b9b242f35e6e692ab15052ed4ed1d5aea75857"
     }
   ],
-  "preservation_rule": "Preserve both approved pages exactly unless Brian Mountford explicitly requests changes."
+  "preservation_rule": "Preserve both approved pages exactly unless Brian Mountford explicitly requests changes.",
+  "main_entrance_entry": 133,
+  "archives_anchor": "double-jackpot"
 }

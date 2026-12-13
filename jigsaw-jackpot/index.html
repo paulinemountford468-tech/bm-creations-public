@@ -1,0 +1,17 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Jigsaw Jackpot | Brian Mountford</title>
+<style>
+body{margin:0;background:#040925;color:white;font:16px Arial;text-align:center}header,footer{display:flex;align-items:center;justify-content:center;gap:16px;height:50px}footer{height:64px}a{color:#69f1ef}button{font:bold 16px Arial;color:#091436;background:#ffcb60;border:0;border-radius:8px;padding:12px 18px;cursor:pointer}button:disabled{opacity:.4}main{height:calc(100vh - 114px);height:calc(100dvh - 114px)}main img{width:100%;height:100%;object-fit:contain;cursor:pointer;touch-action:pan-y pinch-zoom}dialog{max-width:82vw;border:none;border-radius:14px}dialog img{display:block;width:min(310px,75vw);margin:auto}dialog a{display:block;margin:12px;color:#162255;overflow-wrap:anywhere}header{font-size:14px}
+</style>
+<header><a href="https://bm-creations-public.vercel.app/BM_MAIN_ENTRANCE_40.html#page-77" target="_blank" rel="noopener">Back to Main Entrance</a><a href="qr.png" id="share">QR code &amp; link</a></header>
+<main><img id="page" src="Jigsaw-1.png" alt="Jigsaw Jackpot"></main>
+<footer><button id="prev" disabled>Back</button><span aria-live="polite" id="count">1 of 5</span><button id="next">Next</button></footer>
+<dialog id="panel"><img src="qr.png" alt="Scan to open the flipbook"><a href="https://bm-creations-public.vercel.app/jigsaw-jackpot/">https://bm-creations-public.vercel.app/jigsaw-jackpot/</a><a href="qr.png" download="Jigsaw-Jackpot-QR.png">Download QR code</a><form method="dialog"><button>Close</button></form></dialog>
+<script>
+const [pic,back,forward,label,dialog,shareLink]=['page','prev','next','count','panel','share'].map(id=>document.getElementById(id));
+let i=1,start;
+function show(j){if(j<1||j>5||j===i)return;let dir=j>i?1:-1;i=j;pic.src='Jigsaw-'+i+'.png';pic.alt='Jigsaw Jackpot Page '+i;back.disabled=i===1;forward.textContent=i===5?'Restart':'Next';label.textContent=i+' of 5';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)pic.animate([{transform:'perspective(1100px) rotateY('+dir*18+'deg)',opacity:.5},{transform:'none',opacity:1}],{duration:270})}
+forward.onclick=()=>show(i===5?1:i+1);back.onclick=()=>show(i-1);
+document.onkeydown=e=>{if(dialog.open)return;if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)};
+pic.onpointerdown=e=>start=e.clientX;pic.onpointerup=e=>{if(start==null)return;let dx=e.clientX-start;start=null;show(i+(Math.abs(dx)>42?(dx<0?1:-1):(e.clientX<innerWidth/2?-1:1)))};
+shareLink.onclick=e=>{e.preventDefault();dialog.showModal()}
+</script></html>

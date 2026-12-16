@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clean Aid Plus | Brian Mountford</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#103955;color:white;font:17px Arial;height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr auto}header,footer{display:flex;justify-content:center;align-items:center;gap:10px;padding:10px}header a{color:white}button,select{background:#ffcf35;border:none;border-radius:9px;color:#103955;padding:10px 15px;font:bold 16px Arial;cursor:pointer}select{background:#fff9e9}main{min-width:0;min-height:0;overflow:auto;perspective:1800px;display:flex}#book{width:100%;position:relative;margin:auto;display:flex;max-width:100%;height:100%;align-items:center;justify-content:center;transform-style:preserve-3d}img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}#book.pair img{width:50%;background:#fff9e9}#book.pair:after{position:absolute;content:'';top:0;bottom:0;left:48%;width:4%;pointer-events:none;background:linear-gradient(90deg,transparent,#412d1426,transparent)}#book.zoom{min-width:max(100%,1100px);height:auto}#book.zoom img{height:auto;cursor:zoom-out}#book.zoom.pair{min-width:max(100%,2000px)}#book.pair{aspect-ratio:2000/858;height:auto;width:min(100%,var(--fit))}#book.pair.quiz{aspect-ratio:2000/600}#book.pair img{height:auto}button:focus-visible,a:focus-visible{outline:3px solid white}#count{min-width:96px;text-align:center}button:disabled{opacity:.5}
+@media(max-width:700px),(max-height:500px){header,footer{gap:6px;padding:6px;flex-wrap:wrap;font-size:13px}button,select{font-size:13px;padding:8px}select{max-width:93px}}
+</style>
+<header><a href="/BM_MAIN_ENTRANCE_40.html#page-155">Back to Main Entrance</a><button id="zoom">Enlarge</button><select aria-label="Choose page"></select><a href="Clean-Aid-Plus-QR.png" target="_blank">QR code</a></header>
+<main><div id="book"></div></main>
+<footer><button id="back">‹ Back</button><span id="count" aria-live="polite"></span><button id="next">Next ›</button></footer>
+<script>
+const names=["Cover", "The order", "The library", "First samples", "Independent tests", "Production", "The broadcast", "Back cover"];
+const descriptions=["T H E   L I F E   O F   B R I A N Clean Aid Plus A Dream Interrupted From the library to the factory floor Brian Mountford", "An order on hold Rowan Advertising was considering importing a hygiene product from America. The price worried me. I asked Edward Rowan to wait while I looked into it. The Life of Brian   /   Page 69 1", "Weeks in the library At Staffordshire University, I spent hours reading medical journals, including The Lancet. One question stayed with me. Could I develop a range of my own? I began making samples by hand. The Life of Brian   /   Pages 69\u201370 2", "My first samples I made liquid soap, hand wash, surface cleaner and wipes. Now I needed an independent opinion. I contacted Professor John F. Kennedy. The Life of Brian   /   Pages 70\u201371 3", "A \u00a32,500 decision Professor Kennedy agreed to arrange independent tests. The fee was \u00a32,500, a great deal of money to me then. When the reports arrived, I took them and my packaging designs back to Edward. He decided to invest in making the range in Britain. The Life of Brian   /   Page 72 4", "Our first production run We rented premises in Stoke-on-Trent, installed the equipment and made our first batches. Then Central Television asked to film us. The Life of Brian   /   Pages 72\u201373 5", "The broadcast I had hoped the programme would introduce our range. Instead, it questioned our claims and showed the condition of the factory, right down to a damaged roof tile. \u201cI was devastated.\u201d The Life of Brian   /   Page 73 6", "A Dream Interrupted \u201cBelieve in your idea, prove it with evidence, and never lose hope.\u201d Brian Mountford Adapted from The Life of Brian, pages 69\u201373"];
+const get=id=>document.getElementById(id),book=get('book'),area=document.querySelector('main'),menu=document.querySelector('select'),zoom=get('zoom'),back=get('back'),next=get('next');
+names.forEach((n,i)=>menu.add(new Option((i+1)+' · '+n,i+1)));
+let page=1,start=1,end=1;
+function range(n,wide){let a=wide&&n>1&&n<8?n-n%2:n;return [a,wide&&a>1&&a<8?a+1:a]}
+function render(animate=false){
+const old=start,prior=Array.from(book.querySelectorAll('img:not([aria-hidden])')),n=Number(location.hash.slice(2));page=Number.isInteger(n)&&n>=1&&n<=8?n:1;
+[start,end]=range(page,innerWidth>=960);
+const pair=end>start;
+book.className=(pair?'pair ':'')+(false?'quiz':'');zoom.textContent='Enlarge';
+book.style.setProperty('--fit',area.clientHeight*2000/(false?600:858)+'px');
+book.replaceChildren();
+for(let i=start;i<=end;i++){const im=new Image();im.alt=descriptions[i-1];im.src='page'+i+'.jpg';im.draggable=false;book.append(im)}
+if(animate&&old!==start&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&book.animate){
+ const f=start>old;
+ if(pair&&prior.length===2){
+ const leaf=prior[f?1:0],reveal=book.children[f?0:1];
+ Object.assign(leaf.style,{position:'absolute',top:'0',left:f?'50%':'0',width:'50%',height:'100%',transformOrigin:f?'left':'right',zIndex:'2'});
+ book.append(leaf);leaf.setAttribute('aria-hidden','true');
+ leaf.animate([{transform:'rotateY(0)'},{transform:'rotateY('+(f?-90:90)+'deg)'}],{duration:210,fill:'forwards',easing:'ease-in'}).onfinish=()=>leaf.remove();
+ reveal.style.transformOrigin=f?'right':'left';reveal.animate([{transform:'rotateY('+(f?90:-90)+'deg)'},{transform:'rotateY(0)'}],{delay:210,duration:220,fill:'backwards',easing:'ease-out'});
+ }else{book.animate([{transform:'rotateY('+(f?65:-65)+'deg)',opacity:.3},{transform:'rotateY(0)',opacity:1}],{duration:300,easing:'ease-out'})}
+}
+menu.value=page;back.disabled=start===1;next.textContent=end===8?'Restart':'Next ›';get('count').textContent=(pair?start+'–'+end:start)+' of 8';area.scrollTo(0,0);
+}
+function go(n){location.hash='p'+n}
+back.onclick=()=>go(Math.max(1,start-1));next.onclick=()=>go(end===8?1:end+1);menu.onchange=()=>go(menu.value);
+zoom.onclick=()=>{const big=book.classList.toggle('zoom');zoom.textContent=big?'Fit page':'Enlarge';area.scrollTo(0,0)};book.onclick=()=>zoom.click();
+onhashchange=()=>render(true);onresize=()=>render();onkeydown=e=>{if(e.target===menu)return;if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')back.click()};
+let x,y;area.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};area.ontouchend=e=>{let dx=e.changedTouches[0].clientX-x;if(!book.classList.contains('zoom')&&Math.abs(dx)>60&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-y))(dx<0?next:back).click()};render()
+</script></html>

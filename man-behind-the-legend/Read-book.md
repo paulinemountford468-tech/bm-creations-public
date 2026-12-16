@@ -1,5 +1,7 @@
 # The Man Behind the Legend
 
+**[Download both books as a ZIP](https://raw.githubusercontent.com/paulinemountford468-tech/bm-creations-public/main/Brian-Books.zip)** · [Open this PDF](https://raw.githubusercontent.com/paulinemountford468-tech/bm-creations-public/main/man-behind-the-legend/Stan.pdf)
+
 By Brian Mountford · The Life of Brian
 
 ![T H E   L I F E   O F   B R I A N The Man Behind the Legend Memories of my friend Sir Stanley Matthews BRIAN MOUNTFORD](./page1.jpg)

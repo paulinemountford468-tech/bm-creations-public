@@ -14,6 +14,6 @@ By Brian Mountford · The Life of Brian · Page 79
 
 ![A visitor on the ward I went into hospital for a routine operation. When Stan came to see me, doctors, nurses and visitors all wanted to take photographs. In all the excitement, Stan had a present for me. MY PAL BRIAN     /     BRIAN MOUNTFORD 5](./page6.jpg)
 
-![Inside the book Stan had brought me his own book. He’d signed it with these words. “To my best pal Brian” It meant so much to me that Stan had written those words especially for me. MY PAL BRIAN     /     BRIAN MOUNTFORD 6](./page7.jpg)
+![Inside the book Stan had brought me his own book. I remember the inscription as… “TO MY PAL BRIAN” It meant so much to me that Stan had written those words especially for me. MY PAL BRIAN     /     BRIAN MOUNTFORD 6](./page7.jpg)
 
 ![My friend Stan Sir Stanley Matthews and Brian Mountford My Pal Brian From The Life of Brian   ·   Page 79](./page8.jpg)

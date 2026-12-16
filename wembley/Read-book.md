@@ -10,9 +10,9 @@ By Brian Mountford · The Life of Brian
 
 ![Through the tunnel This was the original Wembley Stadium, with its famous twin towers. Before the game, Stan took us through the players’ tunnel and out into the stadium. A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 2](./page3.jpg)
 
-![The England captain I could hardly believe my eyes. There was the England team, with Bobby Moore leading them out. What a player, what a leader and what a gentleman! A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 3](./page4.jpg)
+![The celebrity match Bobby Moore was there to play in the celebrity match before the Cup Final. What a player, what a leader and what a gentleman! A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 3](./page4.jpg)
 
-![Up the steps As the players came up the steps, I got to shake hands with Bobby and the rest of the team. Then Stan pushed the Cup along the shelf in front of me and said… A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 4](./page5.jpg)
+![Shaking hands Before the game, I shook hands with Bobby Moore in the Wembley tunnel. I still remember Stan’s words of advice… A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 4](./page5.jpg)
 
 ![A word of advice “There you are, shake the players’ hands, not pat them on the head!” Stan had a wonderful sense of humour. He could always make people laugh. A DAY AT WEMBLEY I WILL NEVER FORGET     /     BRIAN MOUNTFORD 5](./page6.jpg)
 

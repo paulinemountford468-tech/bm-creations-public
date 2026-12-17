@@ -26,7 +26,7 @@
   const source = new DOMParser().parseFromString(await response.text(), 'text/html');
   const archive = source.querySelector('main');
   if (!archive || source.querySelectorAll('article.entry').length !== 37) throw new Error('Incomplete archive');
-  const features = Array.from(document.querySelectorAll('.feature')).reverse();
+  const features = Array.from(document.querySelectorAll('.feature:not(#alieham-comics-collection)')).reverse();
   features.forEach((feature, index) => {
    const article = source.createElement('article');
    article.className = 'entry';
@@ -115,6 +115,10 @@
    if([8,9,10,16,19,20,22,35,36].includes(number)){entry.querySelectorAll('.status, .desc > span').forEach(note=>note.remove());const desc=entry.querySelector('.desc');if(desc)entry.querySelectorAll(':scope > a').forEach(a=>desc.appendChild(a));}
 
   });
+  // The collection is a directory link, not a numbered flipbook.
+  const comicsDirectory = source.importNode(document.getElementById('alieham-comics-collection'), true);
+  comicsDirectory.className = 'entry';
+  archive.querySelector('#page-38').before(comicsDirectory);
   // Group each new book with its existing character entry; retain old anchors.
   function groupBook(bookNumber, collectionNumber, collectionTitle) {
    const book=archive.querySelector('#page-'+bookNumber);

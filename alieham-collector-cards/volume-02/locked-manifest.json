@@ -1,0 +1,85 @@
+{
+  "cover": "locked",
+  "reserved": [
+    25,
+    37
+  ],
+  "artwork": [
+    {
+      "file": "ALIEHAM_VOLUME_TWO_COVER_LOCKED.png",
+      "sha256": "93fbdfd77a34516f0406f6492322321730d689296bca1944b2b7e6cf5d2bdf4c"
+    },
+    {
+      "file": "ALIEHAM_021_THE_INVISIBLE_HAM_MILKY_WAY_LOCKED.png",
+      "sha256": "9d38437ed7ada9432c855dc310ef596f1c52165be6a0ad1beb15e1c0a09dc19d"
+    },
+    {
+      "file": "ALIEHAM_022_DOLLY_PARTHAM_MILKY_WAY_LOCKED.png",
+      "sha256": "2764192f0d6a999a6e1454078342dc972b64c97a8e7ae29877838040ab3e5b25"
+    },
+    {
+      "file": "ALIEHAM_023_GORDON_HAMSEY_MUDDY_WAY_LOCKED.png",
+      "sha256": "0c1a928f59ac4538c928d928adff0aa8fdb31cf213d639c218f82afe0909eaf3"
+    },
+    {
+      "file": "ALIEHAM_024_DAVID_BAKEHAM_MILKY_WAY_LOCKED.png",
+      "sha256": "cb9e738b61cd261a187ad591fb0778381b8c0048f25191ed557a812f1e11b0d6"
+    },
+    {
+      "file": "ALIEHAM_026_WINSTHAM_CHURCHILL_MILKY_WAY_LOCKED.png",
+      "sha256": "f389d9efe61583313f7632d83ca70cbf8a46e7a16a2d7dc31773774086287232"
+    },
+    {
+      "file": "ALIEHAM_027_DAVID_ATTHAMBOROUGH_MILKY_WAY_LOCKED.png",
+      "sha256": "e9ed4e1187724b424c8b7719db53201b326bedf145eec3f3d4ae7cb651d53047"
+    },
+    {
+      "file": "ALIEHAM_028_HAMDONNA_MILKY_WAY_LOCKED.png",
+      "sha256": "942d2b50eb39c1767b64286258e52204272389c30ae4457f0df006ace78c6c91"
+    },
+    {
+      "file": "ALIEHAM_029_STYMAN_COWELL_MILKY_WAY_LOCKED.png",
+      "sha256": "9a1e3e2e2fe73ae43c7d784513087f4636d4d83bb500e5750efb80f79425e274"
+    },
+    {
+      "file": "ALIEHAM_030_ELTHAM_JOHN_MILKY_WAY_LOCKED.png",
+      "sha256": "1ff1ad1bd1415b1e5797c5154cb787f49314fa75ed8d1a0f1b698ee5463ef3af"
+    },
+    {
+      "file": "ALIEHAM_031_RIHAMNA_MILKY_WAY_LOCKED.png",
+      "sha256": "5af9d4bae580bdd521120bf2977f2402d305e75a6e3ec691b1354198b949486a"
+    },
+    {
+      "file": "ALIEHAM_032_HAMRY_POTTER_MAGIC_WAY_LOCKED.png",
+      "sha256": "271b7c9ebe2cf18fb055a4996678f4027e4a813c40a30c5f37dcee1754e38d2d"
+    },
+    {
+      "file": "ALIEHAM_033_PADDINGTHAM_BEAR_MILKY_WAY_LOCKED.png",
+      "sha256": "1f18b7629d8149e61f20be2f43f872a32c3d592abe531757f752ffe15f7c24fc"
+    },
+    {
+      "file": "ALIEHAM_034_SPIDERHAM_MUDDY_WAY_LOCKED.png",
+      "sha256": "02808e61c6653e4f573cd43210d875cf79a1ab7a42a5ae35a73c0bda115d0314"
+    },
+    {
+      "file": "ALIEHAM_035_BATHAM_MURKY_WAY_LOCKED.png",
+      "sha256": "b240c6bb41711bf790064039c6e39af974b739ea5df5bd780250032f4e2a8444"
+    },
+    {
+      "file": "ALIEHAM_036_SUPERHAM_MURKY_WAY_LOCKED.png",
+      "sha256": "f2d44ea1c971e3d5f5b4e648f6d9ff28f5e997414612e66936b49d2d824dce83"
+    },
+    {
+      "file": "ALIEHAM_038_CLUDIA_WINKLEHAM_MILKY_WAY_LOCKED.png",
+      "sha256": "518eb7172ad2a922aac86d0d3438f952c50010714c2b11d92d5ea2a0313b624d"
+    },
+    {
+      "file": "ALIEHAM_039_LEEHAMNARDO_DI_CAPRIO_MILKY_WAY_LOCKED.png",
+      "sha256": "6794162d0d0868739cc8d6ce36f83717606c9ec192615866398e6c41470a88ea"
+    },
+    {
+      "file": "ALIEHAM_040_HAMRY_CAINE_MILKY_WAY_LOCKED.png",
+      "sha256": "3114793f2c8b52007579b75408d89a544b72e215584db5ea752c427173baf2eb"
+    }
+  ]
+}

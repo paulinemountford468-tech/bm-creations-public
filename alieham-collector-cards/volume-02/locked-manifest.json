@@ -1,7 +1,6 @@
 {
   "cover": "locked",
   "reserved": [
-    25,
     37
   ],
   "artwork": [
@@ -24,6 +23,10 @@
     {
       "file": "ALIEHAM_024_DAVID_BAKEHAM_MILKY_WAY_LOCKED.png",
       "sha256": "cb9e738b61cd261a187ad591fb0778381b8c0048f25191ed557a812f1e11b0d6"
+    },
+    {
+      "file": "ALIEHAM_025_FATHER_CHRISTHAMAS_FINAL_MAGICAL_WAY_LINKED_LOCKED.png",
+      "sha256": "922fcb39a420d1a91f450f8ded0e7dce27e1dab297d60a27acd10d46bc9a499f"
     },
     {
       "file": "ALIEHAM_026_WINSTHAM_CHURCHILL_MILKY_WAY_LOCKED.png",

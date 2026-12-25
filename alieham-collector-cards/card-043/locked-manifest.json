@@ -11,9 +11,12 @@
   "revisedLockDate": "2026-12-25",
   "volume": 3,
   "volumeStatus": "pending completion",
-  "stillSha256": "fbe8be49cfea0a60f52912ad9a5c3b6a7b14962fc65fe29a3cbcbd58bd4778f2",
+  "stillSha256": "8bb3af406d6671c071b58d1fe4af2abf59ef84eec98e5e2ec9c270e719ecaa2d",
   "animationSha256": "c6f64d55eaa3ce0118aa25d5d69e7e5ce25bddc1696f9744b3699413e3049145",
   "animationFrames": 12,
   "animationFrameDurationMs": 1500,
-  "previousStillSha256": "61c6c6a41c3b2486f5d7d2462230551e35a305d32235d3b71790f1fbed0de7ff"
+  "previousStillSha256": "61c6c6a41c3b2486f5d7d2462230551e35a305d32235d3b71790f1fbed0de7ff",
+  "previousRevisedStillSha256": "fbe8be49cfea0a60f52912ad9a5c3b6a7b14962fc65fe29a3cbcbd58bd4778f2",
+  "linkedCard": "025",
+  "finalLockDate": "2026-12-25"
 }

@@ -201,19 +201,21 @@
     "n": 61,
     "title": "061 · CRISTIAHAM RONALDO",
     "route": "MILKY WAY",
-    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "note": "Restored review proof — awaiting final artwork confirmation",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "a36eebc5f65be39fcb5d2a6a493d49b2648f3d5b42c193d25b4d8f79e1fcff64",
+    "display_copy_present": true,
+    "display_path": "card-061-review.webp"
   },
   {
     "n": 62,
-    "title": "062 · LIONEL HAMMESSI",
+    "title": "062 · DOCTOR WHOHAM",
     "route": "MILKY WAY",
-    "note": "NUMBER AGREED · ORIGINAL PROOF NOT RECOVERED",
+    "note": "LOCKED — original supplied and approved by Brian",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "5f4a5ab6265f3bda50904d72f978f5666f3dc9c9b5d1a5eb9e8e51781ddd100f",
+    "display_copy_present": true,
+    "display_path": "card-062-locked.webp"
   },
   {
     "n": 63,
@@ -237,19 +239,21 @@
     "n": 65,
     "title": "065 · ROWHAM ATKINSON",
     "route": "MILKY WAY",
-    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "note": "LOCKED — original supplied and approved by Brian",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "4afdeef7eb11a92eb1288ceb779e6ec6cc8ae54e67e8d9210e3170267ef6c94f",
+    "display_copy_present": true,
+    "display_path": "card-065-locked.webp"
   },
   {
     "n": 66,
     "title": "066 · COUNT DRACUHAM",
     "route": "MURKY WAY",
-    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "note": "LOCKED — original supplied and approved by Brian",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "d84128d9ea0a1f9b3598f61941adf3db3d4c3fdd9184165142a5ee044cee7798",
+    "display_copy_present": true,
+    "display_path": "card-066-locked.webp"
   },
   {
     "n": 67,
@@ -273,10 +277,11 @@
     "n": 69,
     "title": "069 · LUKE STYWALKER",
     "route": "MILKY WAY",
-    "note": "ROUTE APPROVED · CORRECTED PROOF UNAVAILABLE",
+    "note": "Route approved; printed banner still reads ROUTE PENDING",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "447ce6303586858bff767b1fbb3cf503dd214a908f4e431df4ba330ee82f2040",
+    "display_copy_present": true,
+    "display_path": "card-069-review.webp"
   },
   {
     "n": 70,

@@ -1,0 +1,569 @@
+[
+  {
+    "n": null,
+    "title": "VOLUME THREE — 041–060",
+    "route": "",
+    "note": "",
+    "override": null,
+    "sha256": "ffb335ef90efab154bd4a1c6105dae5494a60b9cad4272c94a35c2af980e002e",
+    "display_copy_present": true
+  },
+  {
+    "n": 41,
+    "title": "041 · Hamdy Peters",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "d77afb6d6812213fa13e0f31185980c7bafc23ee27d61115745a35c667b6cc91",
+    "display_copy_present": true
+  },
+  {
+    "n": 42,
+    "title": "042 · Miley Styrus",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "806af751e28509cbb99ca46350add74d6477a7cb85a38783972203da4b6d3a84",
+    "display_copy_present": true
+  },
+  {
+    "n": 43,
+    "title": "043 · Steveham Frayne • Dynhamo",
+    "route": "CELESTIAL WAY",
+    "note": "Final locked still from BM Archives",
+    "override": "043",
+    "sha256": null,
+    "display_copy_present": true
+  },
+  {
+    "n": 44,
+    "title": "044 · Arihama Grande",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "a20a74159f60514032465b9b4a84074fc592990081e4edb3bd7078438b49ea13",
+    "display_copy_present": true
+  },
+  {
+    "n": 45,
+    "title": "045 · Styson Fury",
+    "route": "MUDDY WAY",
+    "note": "MUDDY WAY",
+    "override": null,
+    "sha256": "196a57811df89d1bcbe2f922d41b2ab964c493313bd287f60274c0648db73e84",
+    "display_copy_present": true
+  },
+  {
+    "n": 46,
+    "title": "046 · Hamthony Josua",
+    "route": "MILKY WAY",
+    "note": "Final locked still from BM Archives",
+    "override": "046",
+    "sha256": null,
+    "display_copy_present": true
+  },
+  {
+    "n": 47,
+    "title": "047 · Hamthony McPartlin",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "e3728eba85b5eacc5c47a301ba72bb3e49993d9c6997c61d422e12b69b286507",
+    "display_copy_present": true
+  },
+  {
+    "n": 48,
+    "title": "048 · Declaham Donnely",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "6117b59202f3f1892a36cc40cc72e93409d5e547ae45cc49028ed9ad8b53969d",
+    "display_copy_present": true
+  },
+  {
+    "n": 49,
+    "title": "049 · Emma Watshamm • Hamione",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "bffcb37d78ea1ca91cf6e0e77e1db659bc28848f5c741cc3f0722b65a344064f",
+    "display_copy_present": true
+  },
+  {
+    "n": 50,
+    "title": "050 · Rupertham Grint • Ron Weasham",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "00e37f7ca11b5fca4e3008850c48bbaac9dbb845513faba1631b0ff152323a17",
+    "display_copy_present": true
+  },
+  {
+    "n": 51,
+    "title": "051 · Dwayne Johnsham • The Hock",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "871e8cb45779b7baa5edaa9407943c263a9b36b28948cdf627744da9a8e939f6",
+    "display_copy_present": true
+  },
+  {
+    "n": 52,
+    "title": "052 · Tom Cruisty",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "6e49aeffe137b1c3796b46a58af582efe1f13105ccdafdeb6001747723fbfe08",
+    "display_copy_present": true
+  },
+  {
+    "n": 53,
+    "title": "053 · Ed Sheerham",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "b10637dc580d1fa6c9d6eb095a7ff7fca207798f4c67b7145a8eab6a9f996d48",
+    "display_copy_present": true
+  },
+  {
+    "n": 54,
+    "title": "054 · Mariaham Carey",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "3de4edc27504b4273bfafade120d94811be3b48c274ef47ebae4dc27b342265f",
+    "display_copy_present": true
+  },
+  {
+    "n": 55,
+    "title": "055 · Lady Gagham",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "99c7062d839a8fa026133702562d9c4b1579b4f8751bd7f8706a9bd58f76b4e8",
+    "display_copy_present": true
+  },
+  {
+    "n": 56,
+    "title": "056 · Morgham Freeman",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "5323562c8d2571ff03265079f73bbd95ad285de2caeb384650870def42bbc982",
+    "display_copy_present": true
+  },
+  {
+    "n": 57,
+    "title": "057 · Freddie Mercurham",
+    "route": "MILKY WAY",
+    "note": "Approved route: MILKY WAY · Original gold artwork still awaits ribbon correction.",
+    "override": null,
+    "sha256": "bc1090a2401d345210d372041dafc1853f7efbaa4563e0d79b20ac6f22341f6d",
+    "display_copy_present": true
+  },
+  {
+    "n": 58,
+    "title": "058 · David Tenhamt • WHO?",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "ea80f14a620564cf6a4832dd483346767a0e34de0be7741f312159c5e6cff0f2",
+    "display_copy_present": true
+  },
+  {
+    "n": 59,
+    "title": "059 · Prince Williaham",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "11774b24e6499ff408d69625b1719b5cd85c0f9e5b0511444ec11d445129def6",
+    "display_copy_present": true
+  },
+  {
+    "n": 60,
+    "title": "060 · Princess Catherham",
+    "route": "MILKY WAY",
+    "note": "MILKY WAY",
+    "override": null,
+    "sha256": "67738ea3b7b9e2ac608c1451e2a26f9ba231a07a2d95b438d8f409238eaa112e",
+    "display_copy_present": true
+  },
+  {
+    "n": null,
+    "title": "VOLUME FOUR — 061–080",
+    "route": "",
+    "note": "COVER PROOF · NOT LOCKED",
+    "override": null,
+    "sha256": "4a3a9fb239e3ddc0f1866381e7ea716b317a63474f257172456e09a3c0c72272",
+    "display_copy_present": true
+  },
+  {
+    "n": 61,
+    "title": "061 · CRISTIAHAM RONALDO",
+    "route": "MILKY WAY",
+    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 62,
+    "title": "062 · LIONEL HAMMESSI",
+    "route": "MILKY WAY",
+    "note": "NUMBER AGREED · ORIGINAL PROOF NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 63,
+    "title": "063 · DOCTOR WHOHAM",
+    "route": "MILKY WAY",
+    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 64,
+    "title": "064 · CHARLIE CHOPLIN",
+    "route": "MILKY WAY",
+    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 65,
+    "title": "065 · ROWHAM ATKINSON",
+    "route": "MILKY WAY",
+    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 66,
+    "title": "066 · COUNT DRACUHAM",
+    "route": "MURKY WAY",
+    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 67,
+    "title": "067 · EDDIE MURPHAM",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "4b2c87b0f7a5efd5c2cdf265a749d01cf496d9fc46208624e52c6101cb5c3f1c",
+    "display_copy_present": true
+  },
+  {
+    "n": 68,
+    "title": "068 · DICK VAN STYKE",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "80ca902fb641b9f49d4865c52c3515d7771e972b28ffbb65c3b08de6af8a4c03",
+    "display_copy_present": true
+  },
+  {
+    "n": 69,
+    "title": "069 · LUKE STYWALKER",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · CORRECTED PROOF UNAVAILABLE",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 70,
+    "title": "070 · HARRISHAM FORD",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "f490a02c61a17f44e47a78bb9483f86205c35b5d8ec30cd12eeddd479f318ef7",
+    "display_copy_present": true
+  },
+  {
+    "n": 71,
+    "title": "071 · ROBERT PATTINSHAM",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "1489d205d602e5c53fdd3fc7b54f5457e6b6c7b9428e8536e4988de9f6a7fb0e",
+    "display_copy_present": true
+  },
+  {
+    "n": 72,
+    "title": "072 · HUGH JACKHAM",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "f1aae6dcdb2103afb85957a0416506162edf527cdd0e14f26f51c9d063181eb1",
+    "display_copy_present": true
+  },
+  {
+    "n": 73,
+    "title": "073 · RORY MCHAMROY",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "a3e389d60c53c9eca159cf4f8578f9a63aa8eb63713f4f957f3c18f6ac97fa04",
+    "display_copy_present": true
+  },
+  {
+    "n": 74,
+    "title": "074 · JUDI DENCHHAM",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "1aec973c22127fcb9146ea0f8d83923e634767bb007ceb31ca214e5cee3780de",
+    "display_copy_present": true
+  },
+  {
+    "n": 75,
+    "title": "075 · STYGEL FARAGE",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "1dbd7c18220aa436b3515d1461e7e1258c77b934ebb0780a3193dfd570886d90",
+    "display_copy_present": true
+  },
+  {
+    "n": 76,
+    "title": "076 · NEIL STYAMOND",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "0b4934b50582fd44e1be0c97b87ce14b1dbba12e09f204ae5f5858b1d3aed559",
+    "display_copy_present": true
+  },
+  {
+    "n": 77,
+    "title": "077 · FRANK STYNATRA",
+    "route": "MUDDY WAY",
+    "note": "ARTWORK APPROVED · UPDATED ROUTE PROOF FOR REVIEW",
+    "override": null,
+    "sha256": "73c93f9bf048394f1a825db4ac3c91211b7c541bde2ab98fccd2d8815cfc3a1b",
+    "display_copy_present": true
+  },
+  {
+    "n": 78,
+    "title": "078 · THE GRUFFSTYLO",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · UPDATED PROOF FOR REVIEW",
+    "override": null,
+    "sha256": "0cba354dbd4b22e9850215a5e32dedf8e9cfb71b379e6ca98944b62b5cbd7fb7",
+    "display_copy_present": true
+  },
+  {
+    "n": 79,
+    "title": "079 · KEMMY BOARDENOCK",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "10dae8ce68b8c996b087037d07dac0292014d9892c8b647267d48c98e6a25d55",
+    "display_copy_present": true
+  },
+  {
+    "n": 80,
+    "title": "080 · MR BEASTHAM",
+    "route": "MILKY WAY",
+    "note": "ROUTE APPROVED · FINAL LOCK NOT VERIFIED",
+    "override": null,
+    "sha256": "840fee4d5461038c84dea6e5394ff7360b52f81eb3259765cac56c5f4173b738",
+    "display_copy_present": true
+  },
+  {
+    "n": null,
+    "title": "VOLUME FIVE — 081–100",
+    "route": "",
+    "note": "Cover explicitly approved and locked",
+    "override": null,
+    "sha256": "5ec25cdb57d7f7abe478687a96ece9aa3fffde99655c028e182f39adae9fee8d",
+    "display_copy_present": true
+  },
+  {
+    "n": 81,
+    "title": "081 · MARY POPHAMS / JULIE HAMDREWS",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "d6411ed904da5e70b784091636f2dd8878a62db7ef43cc35df4d7c39a79d7bc6",
+    "display_copy_present": true
+  },
+  {
+    "n": 82,
+    "title": "082 · PETESTY JONES",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "4d1e3a0cab9c8aa7b3e2f628fb9171efac3ef1a55275c4439f51d23ebcc1b951",
+    "display_copy_present": true
+  },
+  {
+    "n": 83,
+    "title": "083 · DANNY HAMVITO",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "4875ed1abec304df243562064d210c5726a3653df2d93f692a03ff88225d5b7c",
+    "display_copy_present": true
+  },
+  {
+    "n": 84,
+    "title": "084 · TOM HAMKS / THE POLAR PIGSPRESS",
+    "route": "MILKY WAY",
+    "note": "Reserved — approved artwork not available",
+    "override": null,
+    "sha256": null,
+    "display_copy_present": false
+  },
+  {
+    "n": 85,
+    "title": "085 · MARCO RUBSTYO",
+    "route": "MUDDY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "f4511900e180235536d35cbccb6d7e56168865f0d2f2092f947f7c828aa0bf0c",
+    "display_copy_present": true
+  },
+  {
+    "n": 86,
+    "title": "086 · GRAHAM NORTHAM",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "58721db72d29494640c94ce269343fbc5bb72266137d8a986916ff3d04abcea8",
+    "display_copy_present": true
+  },
+  {
+    "n": 87,
+    "title": "087 · AUNT HAMNIE",
+    "route": "MUDDY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "f890adc52475f2e306384b17cc50e880e0c4dcd6e691361036d72bd72d910720",
+    "display_copy_present": true
+  },
+  {
+    "n": 88,
+    "title": "088 · MEGHAM MARKLE",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified; route requires confirmation",
+    "override": null,
+    "sha256": "c64eb79753a290d49f57b1fb7e14590a7ce914d86adeb7b03045008d225cccc9",
+    "display_copy_present": true
+  },
+  {
+    "n": 89,
+    "title": "089 · PRINCE HAMRY",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "581ffdc5cbd8dc60260ccefb56152ebf7ac35426702f5d131033fbe34316db72",
+    "display_copy_present": true
+  },
+  {
+    "n": 90,
+    "title": "090 · VICTORIA BAKEHAM / POSH STYCE",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "0c35c51e3a6dfaa0725d909fced02d872ac9d27c723e165b0690ee25ba7738a5",
+    "display_copy_present": true
+  },
+  {
+    "n": 91,
+    "title": "091 · PETE HOGSETH",
+    "route": "MUDDY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "c8f6ce0cad2b25e7f620d4aeb049add9ae66aa65cffe897ec3e43d2f86b7203e",
+    "display_copy_present": true
+  },
+  {
+    "n": 92,
+    "title": "092 · JACK BLACHAM",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "6203ab15ed87c33c37a65fbacc0c885e4f907bf545712797edbf57664ffc4592",
+    "display_copy_present": true
+  },
+  {
+    "n": 93,
+    "title": "093 · CLINT STYWOOD",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "9a1eb2c588ef95d7b9e933a01b7fcfd388c7b362862e65d6b1ab337f45c35767",
+    "display_copy_present": true
+  },
+  {
+    "n": 94,
+    "title": "094 · MICHAEL CAINEHAM",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "22fae95952b7a2d15d04f6f46062570ed852401f901f1824ebabc8f1a16aae9f",
+    "display_copy_present": true
+  },
+  {
+    "n": 95,
+    "title": "095 · ROBERT DOWNEY HAM",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "9f336f9a979e4ad4a7a84c2da0c37ffeb34f35c7cbbc984648356a6cc87f14c5",
+    "display_copy_present": true
+  },
+  {
+    "n": 96,
+    "title": "096 · JOHN TRAVOLTAHAM",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "8c45d891cdda23ba633dd704df409f3ea00f2cd7531e27d838cf8057d47a2d03",
+    "display_copy_present": true
+  },
+  {
+    "n": 97,
+    "title": "097 · OLIVIA NEWTON-HAM",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "ddc8e2d9807fba2a3739f14f38bfdceb6cc80faf9114726b26ac164011ed976e",
+    "display_copy_present": true
+  },
+  {
+    "n": 98,
+    "title": "098 · KEANU REEVEHAM",
+    "route": "MILKY WAY",
+    "note": "Review proof — final lock not verified",
+    "override": null,
+    "sha256": "b46ce828fda474d170da0c2fa06b16b5c2d1a21d96ba1a1e9e6e5dc1ee5a4d6b",
+    "display_copy_present": true
+  },
+  {
+    "n": 99,
+    "title": "099 · BRAD PIG — RARE GOLD",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "8098a46956459123eaeba39625185a6b173aa9252e4d9955134bdb132dc76a28",
+    "display_copy_present": true
+  },
+  {
+    "n": 100,
+    "title": "100 · WILL STY SMITH",
+    "route": "MILKY WAY",
+    "note": "LOCKED ARTWORK",
+    "override": null,
+    "sha256": "8240efc5a6a281c4cd4e84440e05a62cd1db5896bdfaf07fa318f081fc9ee2d2",
+    "display_copy_present": true
+  }
+]

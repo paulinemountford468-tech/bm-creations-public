@@ -219,9 +219,9 @@
   },
   {
     "n": 63,
-    "title": "063 · DOCTOR WHOHAM",
+    "title": "063 · LIONEL MESSTY",
     "route": "MILKY WAY",
-    "note": "LOCK REPORTED · ORIGINAL ARTWORK NOT RECOVERED",
+    "note": "Artwork unavailable — original or approved replacement required.",
     "override": null,
     "sha256": null,
     "display_copy_present": false
@@ -421,12 +421,13 @@
   },
   {
     "n": 84,
-    "title": "084 · TOM HAMKS / THE POLAR PIGSPRESS",
+    "title": "084 · HAMELIA EARHART",
     "route": "MILKY WAY",
-    "note": "Reserved — approved artwork not available",
+    "note": "LOCKED — replacement artwork approved by Brian.",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "30ded402511c47486ebfd105b824f24013671a0d45d0c6bab5f6018f04fd28bc",
+    "display_copy_present": true,
+    "display_path": "card-084-locked.webp"
   },
   {
     "n": 85,

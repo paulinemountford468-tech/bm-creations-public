@@ -219,12 +219,13 @@
   },
   {
     "n": 63,
-    "title": "063 · LIONEL MESSTY",
-    "route": "MILKY WAY",
-    "note": "Artwork unavailable — original or approved replacement required.",
+    "title": "063 · HAMDOLF HITLER",
+    "route": "MURKY WAY",
+    "note": "Corrected artwork · anti-tyranny historical satire · final proof not individually locked.",
     "override": null,
-    "sha256": null,
-    "display_copy_present": false
+    "sha256": "44cc7203bb89bd1f443d36266837da3565bd745f5a9e885fe28b612759db8492",
+    "display_copy_present": true,
+    "display_path": "card-063-review.webp"
   },
   {
     "n": 64,
